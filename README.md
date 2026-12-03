@@ -229,6 +229,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) - Korea Investment & Securities official SDK; includes a Trading MCP, strategy builder, and backtester.
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - OKX official MCP for spot, perpetuals, futures, options, and grid bots.
 - [bybit-exchange/trading-mcp](https://github.com/bybit-exchange/trading-mcp) - Bybit official MCP for the V5 API: market data, spot and derivatives orders, positions, assets, WebSocket streams.
+- [muranwirebaugh-cmyk/ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme official MCP for BNB Chain testnet BTC/ETH/XAU perps, 0-fee or low-fee market launch, and local signing.
 - [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) - Representative MT5 MCP; lets LLMs trade through any MetaTrader 5 broker; MCP connector for a major retail-forex platform.
 - [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) - Alternative MT5 MCP for quotes, trading, and history; uses MCP resources as well as tools.
 - [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) - Representative IBKR MCP; exposes Interactive Brokers TWS / Gateway as MCP tools; aimed at professional-broker workflows.
