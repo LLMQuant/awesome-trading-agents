@@ -311,6 +311,7 @@ Skills 是给 Claude Code 或其他 Agent 系统复用的说明和工作流。�
 - [MobiusQuant/OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill) - ICT / SMC 交易知识 Skill，面向 Claude Code、Codex、OpenClaw 和 Hermes；包含知识卡片、实时行情、技术指标和图表生成。
 - [Superior-Trade/superior-skills](https://github.com/Superior-Trade/superior-skills) - Agent Skills + tool schemas；用于构建、回测和部署 Hyperliquid 交易策略。
 - [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) - 面向 Hyperliquid / Lighter 的 Rust 确定性回测引擎与 Agent Skill；带试错账本、样本外封存检验与防过拟合流程。
+- [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - 零依赖 Python CLI 与 Agent Skill (`SKILL.md`)，支持 Polymarket 与 Kalshi 二元 EV、含滑点分数凯利仓位、多结果荷兰账本套利与跨平台价差分析。
 
 <a id="skills-brokerage"></a>
 ### Brokerage execution & portfolio
