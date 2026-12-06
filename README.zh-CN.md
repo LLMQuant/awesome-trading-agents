@@ -244,6 +244,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [QuantMLResearch/AI-Kline](https://github.com/QuantMLResearch/AI-Kline) - 股票分析工具；结合经典技术分析、AI 预测和 MCP 访问。
 - [wbsu2003/stock-scanner-mcp](https://github.com/wbsu2003/stock-scanner-mcp) - 股票扫描 MCP；提供价格、评分、技术报告和 AI 摘要。
 - [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) - 覆盖 7 个市场的定量选股与无状态形态 Walk-Forward 回放工具；内置零依赖 14 工具 STDIO MCP，公开纯规则 vs AI 重排 T+N 基准对照。
+- [Nimbleway/webrouter](https://github.com/Nimbleway/webrouter) - 开源 Web MCP，供研究 Agent 使用：新闻搜索、网页正文提取，以及免 API Key 调用 SEC EDGAR、欧洲央行（ECB）和美国财政部数据。
 
 > 也相关：[dragon1086/prism-insight](#agents-prism-insight) 放在 Agents；这里提到它，是因为它内置 MCP 支持，适合研究工具场景。
 
