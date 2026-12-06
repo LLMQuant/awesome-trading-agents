@@ -247,6 +247,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [QuantMLResearch/AI-Kline](https://github.com/QuantMLResearch/AI-Kline) - Stock-analysis tool combining classic technical analysis, AI prediction, and MCP access.
 - [wbsu2003/stock-scanner-mcp](https://github.com/wbsu2003/stock-scanner-mcp) - Stock scanner MCP for prices, scoring, technical reports, and AI summaries.
 - [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) - 7-market stock screener, Walk-Forward pattern replay, and 14-tool STDIO MCP with live rules-vs-AI T+N benchmarks.
+- [Nimbleway/webrouter](https://github.com/Nimbleway/webrouter) - Open-source web MCP for research agents: news search, page extraction, keyless SEC EDGAR, ECB and US Treasury data.
 
 > Also relevant: [dragon1086/prism-insight](#agents-prism-insight) is listed under Agents; this section mentions it because it has built-in MCP support for research.
 
