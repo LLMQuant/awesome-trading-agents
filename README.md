@@ -215,6 +215,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - Minimal yfinance MCP; a lightweight Yahoo Finance data option.
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - MCP for filings, earnings calls, financials, stock data, private-market deals, and web research.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted finance data hub; syncs public SEC/FRED/Yahoo/FINRA/CFTC/CBOE data to PostgreSQL and serves it via MCP.
+- [hpower2/iafri-x402-mcp](https://github.com/hpower2/iafri-x402-mcp) - Hosted remote Streamable HTTP MCP server (`https://x402.iafri.com/mcp`) with 120+ pay-per-call x402 v2 & MPP tools covering crypto/DeFi market data, perp funding arb, DEX swap quotes, smart-contract/OFAC security, and macro nowcasts (Base/Solana USDC).
 
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
