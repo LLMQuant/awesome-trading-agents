@@ -212,6 +212,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - 极简 yfinance MCP；获取 Yahoo Finance 数据的轻量选择。
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - 文件 / 财报会议 / 财务 / 股票数据 / 私募交易 / 网络研究；覆盖私募市场交易与 VC 数据。
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - 自部署金融数据中转站；把 SEC / FRED / Yahoo / FINRA / CFTC / CBOE 数据同步到 PostgreSQL，再通过 MCP 给 Agent 查询。
+- [perpspread/awesome-funding-rate-arbitrage](https://github.com/perpspread/awesome-funding-rate-arbitrage) - 免 Key 只读 Streamable HTTP MCP（`https://perpspread.com/api/mcp`，6 个审计工具）与每日自动更新的 7 所（Binance / OKX / Bybit / Bitget / Gate.io / Hyperliquid / Aster）永续合约资金费率 CSV + 90 天 29,328 条已结算 Parquet 回测集，默认采用中性 Standard VIP 0 费率与 L2 盘口滑点审计口径。
 
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
