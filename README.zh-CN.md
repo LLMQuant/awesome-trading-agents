@@ -226,6 +226,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) - 韩国投资证券 KIS 官方 SDK；包含 Trading MCP、strategy builder 和 backtester。
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - OKX 官方 MCP；覆盖现货、永续、期货、期权和网格机器人。
 - [bybit-exchange/trading-mcp](https://github.com/bybit-exchange/trading-mcp) - Bybit 官方 MCP；覆盖 V5 API 的行情、现货与衍生品下单、持仓、资产和 WebSocket 推送。
+- [muranwirebaugh-cmyk/ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme 官方 MCP，面向 BNB Chain 测试网 11 大 Pyth 标的（BTC / ETH / SOL / 黄金 XAU / 白银 XAG 等）永续交易，支持 0.02% / 0.035% 多空平衡超低费率、0 盈利减记及免交私钥本地签名。
 - [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) - MT5 MCP；让 LLM 通过任意 MetaTrader 5 经纪商交易；面向主流零售外汇平台的 MCP 连接器。
 - [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) - 另一个 MT5 MCP；提供行情、交易和历史数据，并同时使用 MCP resources 与 tools。
 - [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) - IBKR MCP；把 Interactive Brokers TWS / Gateway 暴露为 MCP 工具；面向专业经纪商场景。
