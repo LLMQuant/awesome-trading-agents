@@ -198,6 +198,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) - Financial Datasets 厂商官方 MCP；美股 + 加密的基本面（三表 + 比率）+ 价格 + 新闻。
 - [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) - 84+ 信源聚合（Bloomberg / Reuters / FT / CoinDesk 等）+ AI 评定的影响打分 / 交易信号 + WebSocket 流。
 - [BlockRunAI/blockrun-mcp](https://github.com/BlockRunAI/blockrun-mcp) - 按调用计费的实时数据 MCP，使用 x402 微支付；覆盖搜索、研究、行情、加密、X / Twitter。
+- [clearstream-api/clearstream-mcp](https://github.com/clearstream-api/clearstream-mcp) - 零依赖 Node.js MCP server（`npx -y clearstream-mcp`）及 Streamable-HTTP 远程服务，基于纯 HTTP（256 MB）Apify API；覆盖实时 SEC EDGAR 10-K/10-Q/8-K/Form 4 XML 内幕交易、XBRL 财务比率与风险信号检测、Google News 原始链接解码与舆情危机监测，以及 Google Trends 爆发趋势动量。
 <a id="mcps-financemcp"></a>
 - [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) - Tushare + Binance MCP 横跨 A 股 / HK / 美股 / 基金 / 债券 / 宏观 / 稳定币 / 加密 / 财经新闻。
 - [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) - 零依赖 TypeScript 股票数据 SDK + 内置 MCP server；覆盖 A / H / 美股和公募基金，支持 Browser / Node.js、CLI 与 Claude Code / Codex。
