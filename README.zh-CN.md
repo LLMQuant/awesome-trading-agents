@@ -212,6 +212,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - 极简 yfinance MCP；获取 Yahoo Finance 数据的轻量选择。
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - 文件 / 财报会议 / 财务 / 股票数据 / 私募交易 / 网络研究；覆盖私募市场交易与 VC 数据。
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - 自部署金融数据中转站；把 SEC / FRED / Yahoo / FINRA / CFTC / CBOE 数据同步到 PostgreSQL，再通过 MCP 给 Agent 查询。
+- [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas) - 托管 Streamable HTTP MCP 服务（`https://holosol.xyz/mcp`、`https://ftl.holosol.xyz/mcp`），提供 Solana 与 13 条 EVM 主网 JSON-RPC、37 个 Solana DEX LP 费率分析及实时可验证 x402 策略竞技场（`https://holosol.xyz/api/x402/arena`，9 个源 35 个可验证链上 EV/凯利策略），内置免费试用与按次 USDC 结算。
 
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
