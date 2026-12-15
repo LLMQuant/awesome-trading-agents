@@ -212,6 +212,8 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - 极简 yfinance MCP；获取 Yahoo Finance 数据的轻量选择。
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - 文件 / 财报会议 / 财务 / 股票数据 / 私募交易 / 网络研究；覆盖私募市场交易与 VC 数据。
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - 自部署金融数据中转站；把 SEC / FRED / Yahoo / FINRA / CFTC / CBOE 数据同步到 PostgreSQL，再通过 MCP 给 Agent 查询。
+- [adityawirawan002/funding-radar](https://github.com/adityawirawan002/funding-radar) - 免 API Key 永续合约资金费率套利 MCP；实时监控 Hyperliquid / Binance / Bybit / Lighter / dYdX v4 / Aster / Bitget 7 大交易所年化费率差。
+- [adityawirawan002/loopguard](https://github.com/adityawirawan002/loopguard) - 免 API Key DeFi 固定收益与借贷风险 MCP；覆盖 Pendle v2 PT 收益率与 Morpho Blue 借贷池利用率拐点预警。
 
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
@@ -233,6 +235,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) - 独立 QuantConnect MCP；重点是策略研究和工作流自动化。
 
 > 如果你在看 Skills，也可以看 [krakenfx/kraken-cli](#mcps-kraken-cli)（附带 50 个 SKILL.md）和 [coinbase/agents](#mcps-coinbase-agents)，它们都内置 Agent Skills；完整介绍放在这里，因为它们主要是交易所交易工具。
+- [adityawirawan002/agentroute](https://github.com/adityawirawan002/agentroute) - 非托管 59 链跨链桥（Relay.link + deBridge DLN）、7 链 DEX 聚合与 CoW Swap 抗 MEV 意图报价 MCP，仅返回未签名 calldata。
 
 <a id="mcps-research-tools"></a>
 ### Research tools / analysis
@@ -261,6 +264,8 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) - Polymarket 纸面交易模拟器；MCP server + 实时订单簿 + 策略回测；面向 AI Agent 使用。
 <a id="mcps-oracle3"></a>
 - [YichengYang-Ethan/oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) - 预测市场 MCP server；让 LLM Agent 获取 Kalshi / Polymarket 盘口、含手续费套利检查与模拟交易。
+- [adityawirawan002/sharp-radar](https://github.com/adityawirawan002/sharp-radar) - 免 API Key Polymarket 巨鲸集群雷达与 UMA 预言机争议 / 2 小时挑战期实时监控（OracleWatch）MCP。
+- [adityawirawan002/crossarb](https://github.com/adityawirawan002/crossarb) - 免 API Key Polymarket × Kalshi 跨市场套利 MCP；严格实体/日期匹配并扣除 Kalshi 动态手续费计算净收益。
 
 <a id="mcps-backtesting"></a>
 ### Strategy / backtesting platforms
