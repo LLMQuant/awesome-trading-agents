@@ -215,6 +215,8 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - Minimal yfinance MCP; a lightweight Yahoo Finance data option.
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - MCP for filings, earnings calls, financials, stock data, private-market deals, and web research.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted finance data hub; syncs public SEC/FRED/Yahoo/FINRA/CFTC/CBOE data to PostgreSQL and serves it via MCP.
+- [adityawirawan002/funding-radar](https://github.com/adityawirawan002/funding-radar) - Keyless Streamable HTTP & stdio MCP scanning live annualized perpetual funding-rate spreads across 7 venues (Hyperliquid, Binance, Bybit, Lighter, dYdX v4, Aster, Bitget).
+- [adityawirawan002/loopguard](https://github.com/adityawirawan002/loopguard) - Keyless MCP for Pendle v2 PT fixed yields and Morpho Blue lending utilization kink risk across Ethereum, Base, and Arbitrum.
 
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
@@ -236,6 +238,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) - Independent QuantConnect MCP focused on strategy research and workflow automation.
 
 > Also useful for Skills readers: [krakenfx/kraken-cli](#mcps-kraken-cli) (50 bundled SKILL.md packages) and [coinbase/agents](#mcps-coinbase-agents) both include Agent Skills. Their main entries stay here because they are primarily exchange trading tools.
+- [adityawirawan002/agentroute](https://github.com/adityawirawan002/agentroute) - Non-custodial 59-chain cross-chain bridge (Relay.link + deBridge DLN), 7-chain DEX swap, and CoW Swap MEV-protected intent MCP returning unsigned calldata.
 
 <a id="mcps-research-tools"></a>
 ### Research tools / analysis
@@ -264,6 +267,8 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) - Polymarket paper-trading simulator; MCP server + real-time order book + strategy backtesting; built for AI agents.
 <a id="mcps-oracle3"></a>
 - [YichengYang-Ethan/oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) - Prediction-market MCP server: LLM agents get Kalshi/Polymarket books, fee-aware arbitrage checks, and paper trading.
+- [adityawirawan002/sharp-radar](https://github.com/adityawirawan002/sharp-radar) - Keyless Polymarket whale cluster radar and live UMA Optimistic Oracle dispute / 2-hour challenge-window tracker (`OracleWatch`) over Streamable HTTP MCP.
+- [adityawirawan002/crossarb](https://github.com/adityawirawan002/crossarb) - Keyless Polymarket vs Kalshi cross-venue arbitrage MCP with strict entity/date matching and exact Kalshi taker-fee net-edge math.
 
 <a id="mcps-backtesting"></a>
 ### Strategy / backtesting platforms
