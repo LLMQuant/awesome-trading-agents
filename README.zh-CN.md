@@ -311,6 +311,8 @@ Skills 是给 Claude Code 或其他 Agent 系统复用的说明和工作流。�
 - [MobiusQuant/OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill) - ICT / SMC 交易知识 Skill，面向 Claude Code、Codex、OpenClaw 和 Hermes；包含知识卡片、实时行情、技术指标和图表生成。
 - [Superior-Trade/superior-skills](https://github.com/Superior-Trade/superior-skills) - Agent Skills + tool schemas；用于构建、回测和部署 Hyperliquid 交易策略。
 - [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) - 面向 Hyperliquid / Lighter 的 Rust 确定性回测引擎与 Agent Skill；带试错账本、样本外封存检验与防过拟合流程。
+- [weisssschnee/akshare-quant-playbook-skill](https://github.com/weisssschnee/akshare-quant-playbook-skill) - 面向 Claude Code 与 Cursor 的 A 股确定性因子复现与实盘制度回测审计 Skill；强制执行 `T+1`、一字涨跌停锁仓、非对称印花税、Barra 风格正交剥离与零依赖 Python AST 未来函数静态扫描。
+- [weisssschnee/hyperliquid-perp-signal-benchmark](https://github.com/weisssschnee/hyperliquid-perp-signal-benchmark) - 永续合约执行脱水评测 Skill 与回测基准；在强制 `lag=1` 延迟、`3.5 bps` 滑点、8h 资金费率拖累、调仓死区滤波与时段块打乱标签（Placebo）对照下检验 AI 交易信号。
 
 <a id="skills-brokerage"></a>
 ### Brokerage execution & portfolio
