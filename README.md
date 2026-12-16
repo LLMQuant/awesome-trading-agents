@@ -314,6 +314,8 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 - [MobiusQuant/OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill) - ICT / SMC trading-knowledge Skill for Claude Code, Codex, OpenClaw, and Hermes; includes curated knowledge cards, real-time market data, indicators, and chart generation.
 - [Superior-Trade/superior-skills](https://github.com/Superior-Trade/superior-skills) - Agent Skills and tool schemas for building, backtesting, and deploying Hyperliquid trading strategies.
 - [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) - Deterministic Rust backtest engine and Agent Skill for Hyperliquid/Lighter with trial ledgers and sealed holdout.
+- [weisssschnee/akshare-quant-playbook-skill](https://github.com/weisssschnee/akshare-quant-playbook-skill) - Deterministic China A-share factor reproduction and real-rule backtest auditor Skill for Claude Code and Cursor; enforces `T+1`, one-word limit-up/limit-down locks, asymmetric stamp duty, Barra style orthogonalization, and zero-dependency AST lookahead leak scanning.
+- [weisssschnee/hyperliquid-perp-signal-benchmark](https://github.com/weisssschnee/hyperliquid-perp-signal-benchmark) - Perpetual-futures execution dehydration Skill and harness testing 5m AI trading signals under mandatory `lag=1` latency, `3.5 bps` slippage, 8h funding drag, deadband hysteresis, and block-shuffled placebo controls.
 
 <a id="skills-brokerage"></a>
 ### Brokerage execution & portfolio
