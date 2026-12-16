@@ -269,6 +269,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 ### Strategy / backtesting platforms
 
 - [whchien/ai-trader](https://github.com/whchien/ai-trader) - Backtrader-based framework with 20+ strategies, multi-market support, CLI tools, and an embedded MCP for agent workflows.
+- [withinwork/fillproof](https://github.com/withinwork/fillproof) - MIT forensic backtest auditor and stdlib-only local stdio MCP server (6 tools, no API key): black-box prefix-mutation look-ahead prover, OHLC same-bar SL/TP ambiguity bounds, partial-fill & perp wick-liquidation stress tests, DP omniscient return ceiling, capacity wall, OHLCV sanity guard, and DSR/PBO.
 
 <a id="skills"></a>
 ## Skills

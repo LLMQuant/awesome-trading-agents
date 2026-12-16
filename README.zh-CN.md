@@ -266,6 +266,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 ### Strategy / backtesting platforms
 
 - [whchien/ai-trader](https://github.com/whchien/ai-trader) - Backtrader 驱动的回测框架；20+ 策略、多市场支持、CLI 工具和内置 MCP，方便 Agent 做策略迭代。
+- [withinwork/fillproof](https://github.com/withinwork/fillproof) - MIT 开源量化回测防作弊审计器与零额外依赖本地 stdio MCP 服务（6 个只读工具，无需 API Key）：支持黑盒前缀变异未来函数证明、OHLC 同柱止盈止损顺序歧义、部分成交机会成本与永续穿针强平压测、全知 DP 理论收益上界、流动性容量墙、OHLCV 脏数据体检及 DSR/PBO。
 
 <a id="skills"></a>
 ## Skills
