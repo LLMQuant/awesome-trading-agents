@@ -217,6 +217,8 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted finance data hub; syncs public SEC/FRED/Yahoo/FINRA/CFTC/CBOE data to PostgreSQL and serves it via MCP.
 
 <a id="mcps-brokerage"></a>
+- [yy3350008-lgtm/apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) - Zero-dependency MCP server and OpenAPI 3.0 gateway for official SEC EDGAR 10-K, 10-Q, and 8-K filings, normalized US-GAAP XBRL fundamentals (Revenue, YoY, Operating Margin, Cash, EPS), Item-aware financial RAG chunks, and arXiv/OpenAlex research papers.
+
 ### Brokerage / exchange trading
 
 <a id="mcps-alpaca"></a>
