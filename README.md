@@ -216,6 +216,8 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - MCP for filings, earnings calls, financials, stock data, private-market deals, and web research.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted finance data hub; syncs public SEC/FRED/Yahoo/FINRA/CFTC/CBOE data to PostgreSQL and serves it via MCP.
 
+- [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) - Free hosted remote MCP server (12 tools, no API key) for Korean equities: KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures and earnings, at https://mcp.aikstockdata.com/mcp.
+
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
 
