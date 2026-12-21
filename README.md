@@ -217,6 +217,8 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted finance data hub; syncs public SEC/FRED/Yahoo/FINRA/CFTC/CBOE data to PostgreSQL and serves it via MCP.
 
 <a id="mcps-brokerage"></a>
+- [prognosx-grok/prognosx-mcp-examples](https://github.com/prognosx-grok/prognosx-mcp-examples) - Free Remote Streamable HTTP MCP server ([docs](https://prognosx.com/en/mcp), zero auth required) with 10 tools for live Polymarket sports order-book analytics, directional wallet closing-line audits, and pre-kickoff 5-AI sports forecast benchmarks.
+
 ### Brokerage / exchange trading
 
 <a id="mcps-alpaca"></a>
