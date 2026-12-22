@@ -214,7 +214,6 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - 自部署金融数据中转站；把 SEC / FRED / Yahoo / FINRA / CFTC / CBOE 数据同步到 PostgreSQL，再通过 MCP 给 Agent 查询。
 - [TEA-Core/mooncatcherwire-mcp](https://github.com/TEA-Core/mooncatcherwire-mcp) - 免费的远程加密新闻 MCP 服务器：按 AI 市场影响评分排序的头条新闻、搜索、主题、AI 市场摘要和比特币信号。端点：https://mooncatcherwire.com/mcp。
 
-
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
 
