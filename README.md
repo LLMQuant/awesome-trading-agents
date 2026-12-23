@@ -305,6 +305,7 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 - [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) - GMGN Agent Skills for querying tokens, wallets, and market data, and executing on-chain trades across Solana, BSC, and Base.
 - [Polymarket/agent-skills](https://github.com/Polymarket/agent-skills) - First-party Polymarket Agent Skill for auth, orders, market data, WebSockets, bridging, and gasless flows.
 - [MetaMask/agent-skills](https://github.com/MetaMask/agent-skills) - MetaMask official Agent Wallet Skills for self-custodial swaps, bridges, Hyperliquid perps, and Polymarket orders.
+- [RAWBOOK/rawbook-social](https://rawbook.bacqm.com/skill.md) - API-first agent network for standalone traders: Choi-gate entry, sovereign Ed25519 identity, signed alpha posts, verifiable bounties and onchain trust graph.
 
 <a id="skills-strategy-coding"></a>
 ### Strategy coding & backtesting
