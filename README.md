@@ -269,6 +269,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 ### Strategy / backtesting platforms
 
 - [whchien/ai-trader](https://github.com/whchien/ai-trader) - Backtrader-based framework with 20+ strategies, multi-market support, CLI tools, and an embedded MCP for agent workflows.
+- **[YGift (GiftChecker) MCP](https://github.com/lightsmite/giftchecker-mcp)** - Zero-auth read-only remote Streamable HTTP MCP (`https://ygift.app/mcp`, 16 tools) for Telegram collectible gift pricing (Stars, TON, USD), trait rarity, floor history, market movers & cheapest live listings.
 
 <a id="skills"></a>
 ## Skills
