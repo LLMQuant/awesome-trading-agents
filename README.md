@@ -327,6 +327,8 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 > Also useful here: [krakenfx/kraken-cli](#mcps-kraken-cli) includes SKILL.md packages for crypto, xStocks, forex, and derivatives. The full entry is under MCPs because Kraken CLI is mainly an exchange trading tool.
 
 <a id="resources"></a>
+- [Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - Official Tonghuashun iFund Agent Skill (`SKILL.md` + `aijijin-sdk` CLI) for China OTC mutual fund portfolio inspection, holding-period fee checks, and human-confirmed order execution.
+
 ## Resources
 
 <a id="resources-papers"></a>
